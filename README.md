@@ -23,5 +23,5 @@ This dataset is synthetic, built with realistic but artificial relationships and
 - One-hot encoding, data leakage, class balance checks
 
 ## Files
-- poultry_sales_ml_models.ipyn` - main analysis
+- poultry_sales_ml_models.ipynb - main analysis
 - mabu_poultry_6months.csv - raw data
